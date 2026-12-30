@@ -7,8 +7,7 @@
  */
 export default (originalArray, newValues, keys) => originalArray.map((item) => {
   const found = newValues.find((newItem) =>
-    keys.every((key) => newItem[key] === item[key])
-  )
+    keys.every((key) => newItem[key] === item[key]))
 
   return found ? { ...item, ...found } : item
 })

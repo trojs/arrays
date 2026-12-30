@@ -49,19 +49,19 @@
         "lint:report": "eslint -f json -o report.json",
         "lint:fix": "eslint --fix",
         "lint:types": "tsc --noEmit --project tsconfig.json --skipLibCheck",
-        "generate:types": "rm -rf ./types && tsc --skipLibCheck --declaration --allowJs --emitDeclarationOnly --outDir ./types ./src/helpers.js",
+        "generate:types": "rm -rf ./types && tsc --ignoreConfig --strict false --module nodenext --skipLibCheck --declaration --allowJs --emitDeclarationOnly --outDir ./types ./src/helpers.js",
         "test": "node --test --experimental-test-coverage --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=./coverage/lcov.info",
         "example": "node example/node.js",
-        "cpd": "node_modules/jscpd/bin/jscpd src",
+        "cpd": "jscpd src",
         "vulnerabilities": "npm audit --production"
     },
     "devDependencies": {
-        "@trojs/lint": "^0.4.0",
+        "@trojs/lint": "^0.5.0",
         "@types/node": "^26.0.0",
         "eslint": "^10.0.0",
         "globals": "^17.0.0",
-        "jscpd": "^4.0.5",
-        "typescript": "^5.9.2"
+        "jscpd": "^5.0.0",
+        "typescript": "^6.0.0"
     },
     "type": "module",
     "engines": {
@@ -70,8 +70,5 @@
     "funding": {
         "type": "github",
         "url": "https://github.com/sponsors/w3nl"
-    },
-    "overrides": {
-        "xml2js": "^0.6.0"
     }
 }
