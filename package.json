@@ -56,7 +56,7 @@
         "vulnerabilities": "npm audit --production"
     },
     "devDependencies": {
-        "@trojs/lint": "^0.4.0",
+        "@trojs/lint": "^0.5.0",
         "@types/node": "^26.0.0",
         "eslint": "^10.0.0",
         "globals": "^17.0.0",
